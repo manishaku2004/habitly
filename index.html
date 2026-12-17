@@ -1,13 +1,425 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <meta name="description"
+        content="Habitly helps you build positive daily habits, track your progress and stay consistent.">
+
+    <meta name="author" content="Manisha Kumari">
+
+    <title>Habitly | Your Daily Habit Tracker</title>
     <link rel="stylesheet" href="style.css">
+    
 </head>
+
 <body>
-    <h1>Habitly</h1>
-    <p> created by manisha</p>
+
+    
+         <!-- HEADER: BRAND AND NAVIGATION -->
+    
+
+    <header>
+
+        <div>
+            <a href="#home" aria-label="Habitly home">
+                <span aria-hidden="true">🌱</span>
+                <strong>Habitly</strong>
+            </a>
+
+            <p>Small steps. Big changes.</p>
+        </div>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#habits">My Habits</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+
+        <div>
+            <p>
+                <time datetime="2026-12-17">
+                    Thursday, 17 December 2026
+                </time>
+            </p>
+
+            <p>
+                <span aria-hidden="true">👤</span>
+                <strong>Manisha</strong>
+            </p>
+        </div>
+
+    </header>
+
+
+    <main id="home">
+
+       <!-- WELCOME SECTION -->
+
+        <section aria-labelledby="welcome-heading">
+
+            <p>YOUR PERSONAL HABIT SPACE</p>
+
+            <h1 id="welcome-heading">
+                Welcome back, Manisha! 👋
+            </h1>
+
+            <p>
+                Every day is a new opportunity to become
+                a better version of yourself.
+            </p>
+
+            <p>
+                Stay focused, stay consistent and
+                celebrate your small wins.
+            </p>
+
+            <a href="#habits">Explore My Habits</a>
+
+        </section>
+
+
+       <!-- PROGRESS OVERVIEW -->
+
+        <section id="overview" aria-labelledby="overview-heading">
+
+            <header>
+                <h2 id="overview-heading">Your Progress</h2>
+
+                <p>
+                    Here's a quick look at your daily
+                    achievements and consistency.
+                </p>
+            </header>
+
+
+            <!-- Statistics 1 -->
+
+            <article aria-labelledby="completed-heading">
+
+                <p aria-hidden="true">✅</p>
+
+                <h3 id="completed-heading">Done Today</h3>
+
+                <p>
+                    <strong>3 / 5</strong>
+                </p>
+
+                <p>Habits completed today</p>
+
+                <progress value="3" max="5">
+                    60%
+                </progress>
+
+            </article>
+
+
+            <!-- Statistics 2 -->
+
+            <article aria-labelledby="streak-heading">
+
+                <p aria-hidden="true">🔥</p>
+
+                <h3 id="streak-heading">Best Streak</h3>
+
+                <p>
+                    <strong>12 Days</strong>
+                </p>
+
+                <p>Your longest consistency record</p>
+
+            </article>
+
+
+            <!-- Statistics 3 -->
+
+            <article aria-labelledby="weekly-heading">
+
+                <p aria-hidden="true">📈</p>
+
+                <h3 id="weekly-heading">This Week</h3>
+
+                <p>
+                    <strong>78%</strong>
+                </p>
+
+                <p>Weekly habit completion rate</p>
+
+                <progress value="78" max="100">
+                    78%
+                </progress>
+
+            </article>
+
+        </section>
+
+
+<!-- DAILY HABITS SECTION -->
+
+        <section id="habits" aria-labelledby="habits-heading">
+
+            <header>
+
+                <h2 id="habits-heading">My Daily Habits</h2>
+
+                <p>
+                    Build a routine that makes you healthier,
+                    happier and more productive.
+                </p>
+
+                <p>
+                    <strong>5 Daily Habits</strong>
+                    <span aria-hidden="true"> | </span>
+                    <span>Keep your streak alive!</span>
+                </p>
+
+            </header>
+
+
+            <!-- HABIT 1: READING -->
+
+            <article aria-labelledby="reading-heading">
+
+                <header>
+                    <p aria-hidden="true">📚</p>
+
+                    <h3 id="reading-heading">Daily Reading</h3>
+
+                    <p>
+                        <strong>🔥 7 Days Streak</strong>
+                    </p>
+                </header>
+
+                <p>
+                    Make reading a part of your daily routine.
+                    Learn something new every day.
+                </p>
+
+                <ul>
+                    <li>Daily Goal: 30 Minutes</li>
+                    <li>Category: Personal Growth</li>
+                </ul>
+
+                <button type="button">
+                    Complete
+                </button>
+
+            </article>
+
+
+            <!-- HABIT 2: DRINK WATER -->
+
+            <article aria-labelledby="water-heading">
+
+                <header>
+                    <p aria-hidden="true">💧</p>
+
+                    <h3 id="water-heading">Drink Water</h3>
+
+                    <p>
+                        <strong>🔥 12 Days Streak</strong>
+                    </p>
+                </header>
+
+                <p>
+                    Stay hydrated throughout the day
+                    and take care of your health.
+                </p>
+
+                <ul>
+                    <li>Daily Goal: 8 Glasses</li>
+                    <li>Category: Health</li>
+                </ul>
+
+                <button type="button">
+                    Complete
+                </button>
+
+            </article>
+
+
+            <!-- HABIT 3: EXERCISE -->
+
+            <article aria-labelledby="exercise-heading">
+
+                <header>
+                    <p aria-hidden="true">🏃</p>
+
+                    <h3 id="exercise-heading">Daily Exercise</h3>
+
+                    <p>
+                        <strong>🔥 5 Days Streak</strong>
+                    </p>
+                </header>
+
+                <p>
+                    Keep your body active with regular
+                    exercise and physical movement.
+                </p>
+
+                <ul>
+                    <li>Daily Goal: 30 Minutes</li>
+                    <li>Category: Fitness</li>
+                </ul>
+
+                <button type="button">
+                    Complete
+                </button>
+
+            </article>
+
+
+            <!-- HABIT 4: MEDITATION -->
+
+            <article aria-labelledby="meditation-heading">
+
+                <header>
+                    <p aria-hidden="true">🧘</p>
+
+                    <h3 id="meditation-heading">Meditation</h3>
+
+                    <p>
+                        <strong>🔥 4 Days Streak</strong>
+                    </p>
+                </header>
+
+                <p>
+                    Take a break from your busy schedule.
+                    Give your mind some peaceful moments.
+                </p>
+
+                <ul>
+                    <li>Daily Goal: 10 Minutes</li>
+                    <li>Category: Mindfulness</li>
+                </ul>
+
+                <button type="button">
+                    Complete
+                </button>
+
+            </article>
+
+
+            <!-- HABIT 5: CODING -->
+
+            <article aria-labelledby="coding-heading">
+
+                <header>
+                    <p aria-hidden="true">💻</p>
+
+                    <h3 id="coding-heading">Practice Coding</h3>
+
+                    <p>
+                        <strong>🔥 10 Days Streak</strong>
+                    </p>
+                </header>
+
+                <p>
+                    Improve your programming skills by
+                    solving problems and building projects.
+                </p>
+
+                <ul>
+                    <li>Daily Goal: 1 Hour</li>
+                    <li>Category: Learning</li>
+                </ul>
+
+                <button type="button">
+                    Complete
+                </button>
+
+            </article>
+
+        </section>
+
+
+           <!-- MOTIVATION SECTION -->
+
+        <section aria-labelledby="motivation-heading">
+
+            <h2 id="motivation-heading">
+                A Little Motivation
+            </h2>
+
+            <blockquote>
+                "Success is the sum of small efforts,
+                repeated day in and day out."
+            </blockquote>
+
+            <p>
+                Remember, consistency matters more
+                than perfection.
+            </p>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+
+        <section id="about" aria-labelledby="about-heading">
+
+            <h2 id="about-heading">About Habitly</h2>
+
+            <p>
+                Habitly is a simple habit tracking application
+                designed to help people develop positive routines,
+                monitor their daily activities and achieve
+                personal goals.
+            </p>
+
+            <p>
+                Start small, stay consistent and
+                make every day count.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    
+
+    <footer>
+
+        <div>
+
+            <a href="#home">
+                <span aria-hidden="true">🌱</span>
+                <strong>Habitly</strong>
+            </a>
+
+            <p>
+                Build better habits. Create a better you.
+            </p>
+
+        </div>
+
+        <nav aria-label="Footer navigation">
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#habits">Habits</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+        </nav>
+
+        <p>
+            Built with the CodGen Frontend Internship |
+            <a href="https://codgen.in">codgen.in</a>
+        </p>
+
+        <p>
+            &copy; 2026 Habitly. All rights reserved.
+        </p>
+
+    </footer>
+    <script src="script.js"></script>
+
 </body>
 </html>

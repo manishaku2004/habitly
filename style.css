@@ -1,0 +1,574 @@
+
+
+:root {
+    --primary: #102A43;
+    --primary-light: #243F5B;
+    --teal: #14B8A6;
+    --teal-dark: #0D9488;
+
+    --background: #F4F7FA;
+    --surface: #FFFFFF;
+
+    --text: #243447;
+    --muted: #8492A6;
+
+    --border: #E8EEF3;
+
+    --success-bg: #E5F7EF;
+    --success: #16865D;
+
+    --shadow: 0 5px 22px rgba(16, 42, 67, 0.06);
+    --shadow-hover: 0 12px 30px rgba(16, 42, 67, 0.11);
+
+    --radius: 14px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 25px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+}
+
+
+
+
+body > header {
+    background: var(--surface);
+    min-height: 78px;
+    padding: 14px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    border-bottom: 1px solid var(--border);
+}
+
+body > header > div:first-child a {
+    color: var(--primary);
+    font-size: 25px;
+}
+
+body > header > div:first-child strong {
+    font-weight: 800;
+}
+
+body > header > div:first-child p {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+body > header nav ul,
+body > footer nav ul {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+body > header nav a {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+body > header nav a:hover {
+    color: var(--teal-dark);
+}
+
+body > header > div:last-child {
+    text-align: right;
+    font-size: 12px;
+}
+
+body > header > div:last-child time {
+    color: var(--muted);
+}
+
+body > header > div:last-child strong {
+    color: var(--primary);
+}
+
+
+/* =========================================
+   MAIN LAYOUT
+========================================= */
+
+main {
+    width: min(1120px, 90%);
+    margin: 0 auto;
+}
+
+
+
+   /* WELCOME SECTION */
+
+
+main > section:first-child {
+    background: linear-gradient(
+        120deg,
+        #102A43,
+        #1C4965
+    );
+
+    color: white;
+    margin-top: 35px;
+    padding: 42px;
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+}
+
+main > section:first-child > p:first-child {
+    color: #79DED2;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+main > section:first-child h1 {
+    font-size: clamp(25px, 4vw, 36px);
+    line-height: 1.3;
+    margin-bottom: 13px;
+}
+
+main > section:first-child p {
+    color: #D2DEE8;
+    font-size: 14px;
+    max-width: 600px;
+}
+
+main > section:first-child a {
+    display: inline-block;
+    margin-top: 18px;
+    background: var(--teal);
+    color: #073B38;
+    padding: 11px 19px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: background 0.2s ease;
+}
+
+main > section:first-child a:hover {
+    background: #8AE8DA;
+}
+
+
+
+   /* SECTION HEADINGS */
+
+
+main > section:not(:first-child) {
+    margin-top: 42px;
+}
+
+main section > header {
+    margin-bottom: 20px;
+}
+
+main section > header h2 {
+    color: var(--primary);
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+main section > header p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+
+   /* PROGRESS STATISTICS */
+
+
+#overview {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 17px;
+}
+
+#overview > header {
+    grid-column: 1 / -1;
+}
+
+#overview > article {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 24px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+#overview > article:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+}
+
+#overview > article > p:first-child {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    background: #E8F7F4;
+    border-radius: 11px;
+    font-size: 21px;
+    margin-bottom: 17px;
+}
+
+#overview article h3 {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+#overview article strong {
+    display: block;
+    color: var(--primary);
+    font-size: 28px;
+    margin: 5px 0;
+}
+
+#overview article > p:last-of-type {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+progress {
+    width: 100%;
+    height: 7px;
+    margin-top: 15px;
+    accent-color: var(--teal);
+}
+
+
+   /* HABIT SECTION */
+
+
+#habits {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 17px;
+}
+
+#habits > header {
+    grid-column: 1 / -1;
+}
+
+#habits > header > p:last-child {
+    margin-top: 8px;
+    color: var(--teal-dark);
+    font-weight: 600;
+}
+
+#habits > article {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 24px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+#habits > article:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+
+#habits article header > p:first-child {
+    width: 49px;
+    height: 49px;
+    display: grid;
+    place-items: center;
+    background: #E8F7F4;
+    border-radius: 12px;
+    font-size: 23px;
+    margin-bottom: 17px;
+}
+
+#habits article h3 {
+    color: var(--primary);
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+#habits article header > p:last-child {
+    color: #E28B39;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+#habits article > p {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 13px 0;
+}
+
+#habits article ul {
+    border-top: 1px solid var(--border);
+    padding-top: 13px;
+    margin-bottom: 18px;
+}
+
+#habits article li {
+    color: var(--muted);
+    font-size: 12px;
+    padding: 3px 0;
+}
+
+#habits article button {
+    width: 100%;
+    margin-top: auto;
+    padding: 11px;
+    background: var(--teal);
+    color: white;
+    border: 1px solid var(--teal);
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: all 0.2s ease;
+}
+
+#habits article button:hover {
+    background: var(--teal-dark);
+    border-color: var(--teal-dark);
+}
+
+
+
+   /* MOTIVATION SECTION */
+
+
+#habits ~ section {
+    background: #EAF5F3;
+    padding: 30px;
+    border-radius: var(--radius);
+    text-align: center;
+}
+
+#habits ~ section h2 {
+    color: var(--primary);
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+#habits ~ section blockquote {
+    font-size: 17px;
+    font-weight: 700;
+    color: #167C71;
+    margin-bottom: 12px;
+}
+
+#habits ~ section p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+
+   /* ABOUT SECTION */
+
+
+#about {
+    background: var(--surface);
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+#about h2 {
+    color: var(--primary);
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+#about p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+
+
+   /* FOOTER */
+
+
+body > footer {
+    margin-top: 55px;
+    padding: 30px 7%;
+    background: var(--primary);
+    color: white;
+    text-align: center;
+}
+
+body > footer > div:first-child strong {
+    font-size: 22px;
+}
+
+body > footer > div:first-child p {
+    color: #C2D0DD;
+    font-size: 12px;
+    margin: 5px 0 18px;
+}
+
+body > footer nav ul {
+    justify-content: center;
+    margin-bottom: 18px;
+}
+
+body > footer nav a {
+    color: #C2D0DD;
+    font-size: 12px;
+}
+
+body > footer nav a:hover {
+    color: var(--teal);
+}
+
+body > footer > p {
+    color: #C2D0DD;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+body > footer > p a {
+    color: #79DED2;
+}
+
+
+
+   /* RESPONSIVE DESIGN */
+ 
+
+@media (max-width: 900px) {
+
+    body > header {
+        padding: 15px 5%;
+        flex-wrap: wrap;
+    }
+
+    #overview,
+    #habits {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    main {
+        width: 92%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    body > header {
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    body > header nav {
+        order: 3;
+        width: 100%;
+    }
+
+    body > header nav ul {
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    body > header nav a {
+        font-size: 11px;
+    }
+
+    body > header > div:last-child {
+        font-size: 10px;
+    }
+
+    main {
+        width: 90%;
+    }
+
+    main > section:first-child {
+        padding: 27px 21px;
+        margin-top: 22px;
+    }
+
+    main section > header h2 {
+        font-size: 20px;
+    }
+
+    #overview,
+    #habits {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    #overview > article,
+    #habits > article {
+        padding: 20px;
+    }
+
+    main > section:not(:first-child) {
+        margin-top: 30px;
+    }
+
+    #habits ~ section {
+        padding: 24px 18px;
+    }
+
+    #habits ~ section blockquote {
+        font-size: 15px;
+    }
+
+    body > footer {
+        padding: 25px 15px;
+    }
+
+    body > footer nav ul {
+        gap: 20px;
+    }
+
+}
+
+
+   /* ACCESSIBILITY */
+
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #F4B942;
+    outline-offset: 4px;
+}
